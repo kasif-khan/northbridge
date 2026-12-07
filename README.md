@@ -6,7 +6,6 @@ A small company network with a head office (HQ) and a branch office, built and c
 
 ## Network diagram
 
-![Northbridge topology](screenshots/topology.png)
 
 ```
               ISP (internet, 203.0.113.1)
